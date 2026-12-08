@@ -2,7 +2,7 @@
 <h3>Name:  BALA B   </h3>
 <h3>Register Number:   212224100005    </h3>
 
-# Date: 04/11/2026
+
 <H3>Aim:</H3>
 <p>To ImplementA * Search algorithm for a Graph using Python 3.</p>
 <H3>Algorithm:</H3>
